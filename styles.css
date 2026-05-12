@@ -1,0 +1,102 @@
+/* Basado en Limelight - Versión Modo Oscuro */
+
+/* Estilo general */
+body {
+  font-family:Arial, Helvetica, sans-serif;
+  background-color: #121212; /* Fondo oscuro */
+  color: #e0e0e0; /* Texto claro */
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Menú de navegación */
+nav {
+  background-color: #1f1f1f;
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  color: #e0e0e0;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ff9800; /* Acento naranja */
+}
+
+/* Secciones */
+section {
+  padding: 40px;
+  margin: 30px auto;
+  max-width: 1000px;
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.6);
+}
+
+section h1, section h2 {
+  color: #ff9800;
+  border-bottom: 2px solid #444;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+/* Tablas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table th, table td {
+  border: 1px solid #444;
+  padding: 12px;
+  text-align: center;
+}
+
+table th {
+  background-color: #333;
+  color: #ff9800;
+}
+
+table td {
+  background-color: #222;
+  color: #e0e0e0;
+}
+
+/* Listas */
+ul {
+  list-style-type: square;
+  padding-left: 25px;
+}
+
+/* Imágenes */
+img {
+  max-width: 100%;
+  height: auto;
+  margin: 20px 0;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.6);
+}
+
+/* Conclusión */
+#conclusion {
+  background-color: #1a1a1a;
+  border-left: 6px solid #ff9800;
+  padding: 20px;
+}

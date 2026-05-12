@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Trabajo Académico - HTML y LaTeX</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Menú de navegación -->
+  <nav>
+    <ul>
+      <li><a href="#presentacion">Sobre Mi</a></li>
+      <li><a href="#html">HTML</a></li>
+      <li><a href="#latex">LaTeX</a></li>
+      <li><a href="#comparacion">Comparación</a></li>
+      <li><a href="#actividades">Actividades</a></li>
+      <li><a href="#overleaf">Overleaf</a></li>
+      <li><a href="#pelicula">Piratas de Silicon Valley</a></li>
+      <li><a href="#cuadro">Cuadro Ofimática</a></li>
+      <li><a href="#aprendizajes">Aprendizajes</a></li>
+      <li><a href="#conclusion">Conclusión</a></li>
+    </ul>
+  </nav>
+
+  <!-- Presentación personal -->
+  <section id="presentacion">
+    <h1>Presentación Personal</h1>
+       <img src="images/ProfilePic.jpg" width="25%" alt="Galería 1" style="display: block; margin: 0 auto;">
+    <img src="images/gallery1.jpg" width="25%" alt="Galería 1" style="display: block; margin: 0 auto;">
+    <p>Hola, yo soy <strong>Matías Alejandro Cañete Franco</strong> tengo 21 años, actualmente soy estudiante del primer año de la Licenciatura en Análisis de Sistemas en la Universidad Tecnológica Intercontinental (UTIC) en la 
+      sede de la ciudad de Asunción, Paraguay. </p>
+  </section>
+
+  <!-- Explicación HTML -->
+  <section id="html">
+    <h2>¿Qué es HTML?</h2>
+    <img src="data:image/png;base64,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">
+    <p>El lenguaje de marcado de hipertexto (HyperText Markup Language) o simplemente HTML como se lo conoce es el lenguaje estándar para la creación de páginas web. Es utilizado para la estucturación del contenido y la definición de elementos como los títulos, los párrafos, lás imágenes y los enlaces.</p>
+  </section>
+
+  <!-- Explicación LaTeX -->
+  <section id="latex">
+    <h2>¿Qué es LaTeX?</h2>
+    <img src="data:image/png;base64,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">
+    <p>LaTeX es un sistema de composición de textos orientado a la creación de documentos de carácter científicos y técnicos. Permite el manejo de fórmulas matemáticas y estructuraciones complejas con una gran precisión.</p>
+  </section>
+
+  <!-- Comparación HTML vs LaTeX -->
+  <section id="comparacion">
+    <h2>Diferencias claves entre HTML y LaTeX</h2>
+    <table border="1">
+      <tr>
+        <th>Aspecto</th>
+        <th>HTML</th>
+        <th>LaTeX</th>
+      </tr>
+      <tr>
+        <td>Propósito</td>
+        <td>Diseño de páginas web</td>
+        <td>Creación de documentos científicos y académicos</td>
+      </tr>
+      <tr>
+        <td>Salida</td>
+        <td>Visual en los navegadores</td>
+        <td>Documentos PDF o impresos</td>
+      </tr>
+      <tr>
+        <td>Facilidad</td>
+        <td>Simpleza en el aprendizaje</td>
+        <td>Mayor dificultad de aprendizaje</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Actividades -->
+  <section id="actividades">
+    <h2>Actividades Realizadas</h2>
+    <p>Entre las diversas actividades realizadas tanto en HTML como en LaTex, podemos destacar la creación de documentos
+      en LaTeX a través de Overleaf, elaboración de un cuadro comparativo acerca de las herramientas
+      utilizadas en el ámbito de la ofimática como las hojas de cálculo, procesadores de texto, presentaciones
+      de las diferentes compañias como Microsoft, LibreOffice, Google, etc.</p><br>
+      <p>También podemos destacar la realización de un análisis acerca de la pelicula "Piratas de Silicon Valley"</p><br>
+         <p>En cuánto a HTML se refiere se han realizaron actividades como la creación de diversas páginas web, estructuración de contenido, uso de etiquetas y estilos para mejorar la presentación visual.</p>
+
+  </section>
+
+  <!-- Overleaf -->
+  <section id="overleaf">
+    <h2>Referencia a Overleaf</h2>
+    <img src="data:image/png;base64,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">
+    <p>Los trabajos realizados en LaTeX fueron hechos a través de la plataforma <a href="https://www.overleaf.com/read/gcywtcsymxjr#00ac5f">Overleaf</a>, el cuál nos facilita la edición de manera colaborativa de documentos.</p>
+  </section>
+
+  <!-- Análisis película -->
+  <section id="pelicula">
+    <h2>Análisis de la película "Piratas de Silicon Valley"</h2>
+    <img src="data:image/jpeg;base64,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">
+    <p>La película explica acerca el surgimiento y la rivalidad entre Apple y Microsoft, destaca la innovación y la competitividad en el ámbito tecnológico
+      la cuál nos hace entender acerca de cómo surgió la informática como la conocemos
+      actualmente. Es una manera valiosa de comprender la historia de como se fundaron dos de las empresas más importantes
+      del mundo tecnológico y que tan fundamentales fueron, son y serán ya que sentaron las bases de la industria tecnológica moderna.</p>
+  </section>
+
+  <!-- Cuadro comparativo -->
+  <section id="cuadro">
+   <div class="contenedor-tabla">
+    <h2>Cuadro Comparativo de Ofimática</h2>
+    <p>En este cuadro vamos a comparar las ventajas, desventajas y características de las diferentes herramientas de ofimática
+      de Microsoft, Google y LibreOffice.</p>
+      <table border="1">
+        <tr>
+          <th>Herramienta</th>
+          <th>Ventajas</th>
+          <th>Desventajas</th>
+        </tr>
+        <tr>
+          <td>Microsoft Office</td>
+          <td>Amplia compatibilidad, funciones avanzadas, soporte técnico.</td>
+          <td>Costo elevado, requiere licencia, puede ser complejo para principiantes.</td>
+        </tr>
+        <tr>
+          <td>Google Workspace</td>
+          <td>Colaboración en tiempo real, acceso desde cualquier lugar, integración con otros servicios de Google.</td>
+          <td>Dependencia de internet, limitaciones en funciones avanzadas, preocupaciones de privacidad.</td>
+        </tr>
+        <tr>
+          <td>LibreOffice</td>
+          <td>Gratuito y de código abierto, compatible con múltiples formatos, personalizable.</td>
+          <td>Menos funciones avanzadas que Microsoft Office, menor compatibilidad con algunos formatos propietarios.</td>
+        </tr>
+        </table>
+      </div>
+  </section>
+
+  <!-- Aprendizajes -->
+  <section id="aprendizajes">
+    <h2>Aprendizajes Logrados durante la materia</h2>
+    <ul>
+      <li>Comprensión de los conceptos básicos de HTML y LaTeX.</li>
+      <li>Habilidad para crear documentos estructurados y presentables utilizando LaTeX.</li>
+      <li>Capacidad para diseñar páginas web utilizando HTML.</li>
+      <li>Conocimiento sobre la historia de la informática a través del análisis de la película "Piratas de Silicon Valley".</li>
+      <li>Desarrollo de habilidades colaborativas a través del uso de Overleaf.</li>
+   </ul>
+  </section>
+
+  <!-- Conclusión -->
+  <section id="conclusion">
+    <h2>Conclusión</h2>
+    <p>Gracias a este trabajo podemos concluir que 
+      HTML y LaTeX son herramientas que son fundamentales en nuestra formación académica en el ámbito de la informática. 
+      HTML nos da la posibilidad de la creación de páginas web interactivas, 
+      mientras que LaTeX nos ofrece lograr precisión en la creción de documentación científica. 
+      Ambos programas se complementan mutuamente en el aprendizaje y nos fortalecen en los conocimientos profesionales de nuestra carrera.</p>
+  </section>
+</body>
+</html>
